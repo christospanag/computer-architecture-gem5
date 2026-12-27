@@ -1,0 +1,14 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 15:28:44
+gem5 executing on vm, pid 19034
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part4/cpi_way4KiB_7w -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --l1d_size=28KiB --l1d_assoc=7 --cacheline_size=64 -c /root/gem5/mystery_aarch64 -o 11318
+
+info: Standard input is not a terminal, disabling listeners.
+Global frequency set at 1000000000000 ticks per second
+**** REAL SIMULATION ****
+mystery: AEM=11318 checksum=d7a581f426a49129
+Exiting @ tick 8638656000 because exiting with last active thread context

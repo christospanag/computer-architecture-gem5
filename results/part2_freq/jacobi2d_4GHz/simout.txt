@@ -1,0 +1,13 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 13:32:39
+gem5 executing on vm, pid 14396
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part2_freq/jacobi2d_4GHz -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --cpu-clock=4GHz -I 100000000 -c /root/gem5/cpu_benchmarks/jacobi2d/src/jacobi2d
+
+info: Standard input is not a terminal, disabling listeners.
+Global frequency set at 1000000000000 ticks per second
+**** REAL SIMULATION ****
+Exiting @ tick 163101910500 because a thread reached the max instruction count

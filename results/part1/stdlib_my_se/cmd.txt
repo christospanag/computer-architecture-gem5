@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/stdlib_my_se -r -e /root/work/repo/scripts/my_se.py /root/work/repo/bin/sum_O2 21766

@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part2_best/jacobi2d/i32w2_d128w8_l2-4096w8_b256 -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --l1i_size=32KiB --l1i_assoc=2 --l1d_size=128KiB --l1d_assoc=8 --l2_size=4096KiB --l2_assoc=8 --cacheline_size=256 -I 100000000 -c /root/gem5/cpu_benchmarks/jacobi2d/src/jacobi2d

@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/sum_TimingSimpleCPU_DDR3_2133_8x8 -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches --mem-type=DDR3_2133_8x8 -c /root/work/repo/bin/sum_O2 -o 21766

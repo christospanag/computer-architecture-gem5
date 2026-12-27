@@ -1,0 +1,4 @@
+program,qemu,gem5,difference
+hello,91405,89042,2363
+sum_N,179465,177195,2270
+sum_2N,266529,264259,2270

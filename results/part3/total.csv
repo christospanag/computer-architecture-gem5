@@ -1,0 +1,2 @@
+benchmark,insns,minor_insns_per_s,estimated_hours
+qsort,196384657,295910.0,0.18

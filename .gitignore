@@ -1,0 +1,7 @@
+bin/
+__pycache__/
+*.trace
+# βοηθητικά αρχεία που γράφει ο gem5
+results/**/fs/
+config.dot*
+citations.bib

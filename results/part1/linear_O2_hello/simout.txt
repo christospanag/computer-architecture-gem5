@@ -1,0 +1,14 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 13:23:42
+gem5 executing on vm, pid 13450
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/linear_O2_hello -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches -c /root/work/repo/bin/hello_O2
+
+info: Standard input is not a terminal, disabling listeners.
+Global frequency set at 1000000000000 ticks per second
+**** REAL SIMULATION ****
+Hello world!
+Exiting @ tick 131958500 because exiting with last active thread context

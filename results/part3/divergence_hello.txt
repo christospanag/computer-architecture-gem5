@@ -1,0 +1,72 @@
+σύνολο: qemu 91405, gem5 89042, διαφορά 2363
+
+συνάρτηση                               qemu    gem5  διαφορά
+_dl_lookup_symbol_x                      503       0     +503
+do_lookup_x                              450       0     +450
+__strlen_asimd                             0     420     -420
+_dl_non_dynamic_init                     493     160     +333
+__strlen_generic                         318       0     +318
+_int_malloc                             1175     914     +261
+strcmp                                   225       0     +225
+check_match                              123       0     +123
+_dl_new_object                            83       0      +83
+calloc                                    77       0      +77
+_dl_get_origin                           102      27      +75
+malloc                                   430     369      +61
+__memset_zva64                             0      51      -51
+__pthread_mutex_unlock_usercnt            47       0      +47
+pthread_mutex_lock                        46       0      +46
+_dl_find_object_from_map                 162     116      +46
+_dl_add_to_namespace_list                 38       0      +38
+_dlfo_process_initial                    215     182      +33
+_dlfo_sort_mappings.part.0                64      33      +31
+_dl_setup_hash                            27       0      +27
+__memcpy_mops                             18       0      +18
+_init                                    110      94      +16
+memset                                    10      25      -15
+alloc_perturb                             63      49      +14
+__memcpy_sve                               0      13      -13
+__memset_mops                             12       0      +12
+__memset_generic                          54      43      +11
+_dl_aux_init                             170     164       +6
+memmove                                   10      16       -6
+memcpy                                    10      16       -6
+pthread_mutex_unlock                       5       0       +5
+brk                                       36      33       +3
+__libc_start_main_impl                   301     299       +2
+_dl_early_allocate                        20      18       +2
+__tls_init_tp                             62      61       +1
+getrlimit64                               12      11       +1
+ptmalloc_init.part.0                     629     628       +1
+mprotect                                   6       5       +1
+fstat64                                    9       8       +1
+tcgetattr                                 33      32       +1
+write                                     18      17       +1
+_exit                                      9       8       +1
+
+πρώτες αποκλίσεις (PC πριν τον χωρισμό -> επόμενο PC σε κάθε εργαλείο)
+εντολή     60: 0x40fc68 __memset_generic -> qemu 0x40fcb8 __memset_generic | gem5 0x40fc6c __memset_generic
+εντολή    372: 0x400980 __libc_start_main_impl -> qemu 0x400afc __libc_start_main_impl | gem5 0x400984 __libc_start_main_impl
+εντολή    513: 0x40dcd4 memmove -> qemu 0x40dd48 memmove | gem5 0x40dcd8 memmove
+εντολή    539: 0x40dbe4 memcpy -> qemu 0x40dc58 memcpy | gem5 0x40dbe8 memcpy
+εντολή    593: 0x40ddc4 memset -> qemu 0x40de38 memset | gem5 0x40ddc8 memset
+εντολή    808: 0x414674 _dl_early_allocate -> qemu 0x414678 _dl_early_allocate | gem5 0x41467c _dl_early_allocate
+εντολή    840: 0x40028c _init -> qemu 0x40ec80 __memcpy_mops | gem5 0x40ecc0 __memcpy_sve
+εντολή    866: 0x413e40 __tls_init_tp -> qemu 0x413e44 __tls_init_tp | gem5 0x413e48 __tls_init_tp
+εντολή    883: 0x413e84 __tls_init_tp -> qemu 0x413e88 __tls_init_tp | gem5 0x413e8c __tls_init_tp
+εντολή    919: 0x413eb8 __tls_init_tp -> qemu 0x413ebc __tls_init_tp | gem5 0x413ec0 __tls_init_tp
+εντολή   1025: 0x430ec8 getrlimit64 -> qemu 0x430ecc getrlimit64 | gem5 0x430ed0 getrlimit64
+εντολή   1220: 0x4388f0 _dl_get_origin -> qemu 0x4388f4 _dl_get_origin | gem5 0x4388f8 _dl_get_origin
+εντολή   1323: 0x407fb4 ptmalloc_init.part.0 -> qemu 0x407fb8 ptmalloc_init.part.0 | gem5 0x407fbc ptmalloc_init.part.0
+εντολή   2462: 0x410fac brk -> qemu 0x410fb0 brk | gem5 0x410fb4 brk
+εντολή   2483: 0x410fac brk -> qemu 0x410fb0 brk | gem5 0x410fb4 brk
+εντολή   2569: 0x410fac brk -> qemu 0x410fb0 brk | gem5 0x410fb4 brk
+εντολή   2690: 0x4002ac _init -> qemu 0x40fe80 __memset_mops | gem5 0x40fec0 __memset_zva64
+εντολή   5688: 0x4002bc _init -> qemu 0x410140 __strlen_generic | gem5 0x410000 __strlen_asimd
+εντολή   5744: 0x4002bc _init -> qemu 0x410140 __strlen_generic | gem5 0x410000 __strlen_asimd
+εντολή   5800: 0x4002bc _init -> qemu 0x410140 __strlen_generic | gem5 0x410000 __strlen_asimd
+εντολή   5845: 0x4002bc _init -> qemu 0x410140 __strlen_generic | gem5 0x410000 __strlen_asimd
+εντολή   6087: 0x445f50 _dlfo_process_initial -> qemu 0x445f54 _dlfo_process_initial | gem5 0x445f24 _dlfo_process_initial
+εντολή   6475: 0x445f50 _dlfo_process_initial -> qemu 0x445f54 _dlfo_process_initial | gem5 0x445f24 _dlfo_process_initial
+εντολή   6572: 0x4460e4 _dlfo_sort_mappings.part.0 -> qemu 0x4460c8 _dlfo_sort_mappings.part.0 | gem5 0x4460e8 _dlfo_sort_mappings.part.0
+εντολή   6651: 0x4117c4 mprotect -> qemu 0x4117c8 mprotect | gem5 0x4117cc mprotect

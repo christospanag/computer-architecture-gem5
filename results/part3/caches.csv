@@ -1,0 +1,4 @@
+benchmark,cache,qemu_accesses,qemu_misses,qemu_miss_rate,gem5_accesses,gem5_misses,gem5_miss_rate
+jacobi2d,l1i,100000001,409,4e-06,28737369,478,1.7e-05
+jacobi2d,l1d,42047753,1797809,0.042756,42079004,2694377,0.064031
+jacobi2d,l2,1798218,1798193,0.999986,1798295,1798260,0.999981

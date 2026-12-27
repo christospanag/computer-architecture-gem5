@@ -1,0 +1,14 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 12:46:01
+gem5 executing on vm, pid 30532
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/hello_minor -r -e /root/gem5/configs/example/arm/starter_se.py --cpu=minor tests/test-progs/hello/bin/arm/linux/hello
+
+info: Standard input is not a terminal, disabling listeners.
+info: 1. command and arguments: ['tests/test-progs/hello/bin/arm/linux/hello']
+Global frequency set at 1000000000000 ticks per second
+Hello world!
+exiting with last active thread context (13) @ 24448000

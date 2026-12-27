@@ -1,0 +1,2 @@
+run,simSeconds,simTicks,simInsts,simOps,hostSeconds,hostInstRate,numCycles,cpi,l1d_accesses,l1d_misses,l1d_miss_rate,l1i_accesses,l1i_misses,l1i_miss_rate,l2_accesses,l2_misses,l2_miss_rate
+jacobi2d_TimingSimpleCPU,0.282923,282923279500.0,100000000.0,100003910.0,124.45,803534.0,565846559.0,5.658466,42047880.0,1797820.0,0.042756,100000812.0,321.0,3e-06,1798133.0,1798109.0,0.999987

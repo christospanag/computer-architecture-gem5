@@ -1,0 +1,14 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 13:23:47
+gem5 executing on vm, pid 13491
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/stdlib_se -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache -c /root/work/repo/bin/sum_O2 -o 21766
+
+info: Standard input is not a terminal, disabling listeners.
+Global frequency set at 1000000000000 ticks per second
+**** REAL SIMULATION ****
+N=21766 sum=236890261
+Exiting @ tick 226502000 because exiting with last active thread context

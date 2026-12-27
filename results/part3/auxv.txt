@@ -1,0 +1,2 @@
+qemu-aarch64: HWCAP=b01feffffffb HWCAP2=7fffbff47fc77fff SYSINFO_EHDR=7f60d9df1000
+gem5:         HWCAP=c8d077fb HWCAP2=3f002e80 SYSINFO_EHDR=0

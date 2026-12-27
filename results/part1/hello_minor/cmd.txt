@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part1/hello_minor -r -e /root/gem5/configs/example/arm/starter_se.py --cpu=minor tests/test-progs/hello/bin/arm/linux/hello

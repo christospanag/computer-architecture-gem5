@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part3_caches/jacobi2d_TimingSimpleCPU -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches --l2cache -I 100000000 -c /root/gem5/cpu_benchmarks/jacobi2d/src/jacobi2d

@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part2_freq/jacobi2d_1GHz -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --cpu-clock=1GHz -I 100000000 -c /root/gem5/cpu_benchmarks/jacobi2d/src/jacobi2d

@@ -1,0 +1,1 @@
+/root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part2_mem/qsort_DDR3_2133 -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --mem-type=DDR3_2133_8x8 -I 100000000 -c /root/gem5/cpu_benchmarks/qsort/src/qsort_large -o /root/gem5/cpu_benchmarks/qsort/data/input_large.dat

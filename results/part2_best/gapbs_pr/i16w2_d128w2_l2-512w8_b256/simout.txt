@@ -1,0 +1,15 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Dec 27 2026 12:43:57
+gem5 started Dec 27 2026 15:32:16
+gem5 executing on vm, pid 19205
+command line: /root/gem5/build/ARM/gem5.opt -d /root/work/repo/results/part2_best/gapbs_pr/i16w2_d128w2_l2-512w8_b256 -r -e /root/gem5/configs/deprecated/example/se.py --cpu-type=MinorCPU --caches --l2cache --l1i_size=16KiB --l1i_assoc=2 --l1d_size=128KiB --l1d_assoc=2 --l2_size=512KiB --l2_assoc=8 --cacheline_size=256 -I 100000000 -c /root/gem5/cpu_benchmarks/gapbs_pr/src/gapbs_pr -o '-f /root/gem5/cpu_benchmarks/gapbs_pr/data/graph.sg -n 2'
+
+info: Standard input is not a terminal, disabling listeners.
+Global frequency set at 1000000000000 ticks per second
+**** REAL SIMULATION ****
+Read Time:           0.00065
+Graph has 65536 nodes and 909646 undirected edges for degree: 13
+Exiting @ tick 184819960000 because a thread reached the max instruction count
